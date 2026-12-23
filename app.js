@@ -63,7 +63,7 @@ export function start(D) {
     const txt = el('label', 'txt'); txt.htmlFor = cb.id;
     if (it.subject) txt.append(el('span', 'chip', it.subject));
     txt.append(document.createTextNode(body));
-    if (it.detail) txt.append(el('span', 'detail', it.detail));
+    [].concat(it.detail || []).forEach(d => txt.append(el('span', 'detail', d)));
     if (extra) txt.append(el('span', 'detail warn', extra));
     li.append(cb, txt);
     return li;
@@ -199,7 +199,7 @@ export function start(D) {
     if (examsNext.length) { lines.push('Thi, kiểm tra:'); examsNext.forEach(x => lines.push('- ' + (x.time ? x.time + ' ' : '') + x.subject + (x.note ? ' (' + x.note + ')' : ''))); lines.push(''); }
     lines.push('Việc cần làm:');
     if (!mine.length) lines.push('- Không còn việc nào chưa xong.');
-    mine.forEach(x => lines.push('- ' + (x.subject ? x.subject + ': ' : '') + x.text + (x.detail ? ' (' + x.detail + ')' : '')));
+    mine.forEach(x => lines.push('- ' + (x.subject ? x.subject + ': ' : '') + x.text + (x.detail ? ' (' + [].concat(x.detail).join('; ') + ')' : '')));
     if (tkbRow) lines.push('', 'Lịch học:', 'Sáng: ' + tkbRow[1], 'Chiều: ' + tkbRow[2], 'Soạn cặp: sách vở ' + subjects.join(', '));
     const text = lines.join('\n');
     try { await navigator.clipboard.writeText(text); copy.textContent = 'Đã chép'; setTimeout(() => copy.textContent = 'Chép tin nhắn gửi gia đình', 2000); }
