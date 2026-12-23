@@ -49,3 +49,31 @@ tr.now th{color:var(--pen)}
 .pick a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 16px;text-decoration:none;font-family:var(--display);font-size:1.2rem;font-weight:600}
 .pick a span{display:block;font-family:var(--body);font-size:.875rem;font-weight:400;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Bản 2: thẻ "Tối nay làm gì", tiến độ, đếm ngày */
+nav.kids{position:sticky;top:0;z-index:2;background:var(--paper);padding:8px 0}
+nav.kids a{padding:8px 18px;min-height:40px}
+section.tonight{border:2px solid var(--pen)}
+.lead{font-weight:500;margin:-6px 0 10px}
+.alert{background:var(--marker);color:var(--ink);border-radius:8px;padding:10px 12px;margin-bottom:12px}
+@media (prefers-color-scheme:dark){.alert{color:#fff}}
+.prog{margin:4px 0 6px}
+.bar{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin-bottom:4px}
+.fill{height:100%;width:0;background:var(--pen);border-radius:999px;transition:width .2s}
+.prog.full .muted{color:var(--pen);font-weight:600}
+.item{padding:12px 0;min-height:48px}
+.item input[type=checkbox]{width:26px;height:26px}
+.item .txt{cursor:pointer}
+.detail{display:block;color:var(--muted);font-size:.875rem}
+.detail.warn{color:var(--warn)}
+.info{margin-top:12px;padding-top:4px;border-top:1px dashed var(--line)}
+.kv{display:grid;grid-template-columns:5.5em 1fr;gap:8px;padding:3px 0}
+.kv .k{color:var(--muted);font-size:.875rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin-left:6px;white-space:nowrap;vertical-align:middle}
+.exam{grid-template-columns:1fr}
+.whenbox{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.exam .subj{font-weight:500}
+.exam .note{grid-column:auto}
+tbody th .tag{display:block;margin:2px 0 0;width:max-content}
+ul.plain{margin:0;padding-left:1.1em}
+ul.plain li{padding:3px 0}
+.pick a b{display:block;font-family:var(--body);font-size:.95rem;font-weight:500;color:var(--ink);margin-top:6px}

@@ -7,15 +7,31 @@
 <title>Bài tập hàng ngày</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main>
 <header><h1>Bài tập hàng ngày</h1><div class="muted">Chọn trang của từng bạn.</div></header>
-<div class="pick">
-<a href="messi.html">Messi<span>Lớp 6/4</span></a>
-<a href="chelsea.html">Chelsea<span>Lớp 3/6</span></a>
+<div class="pick" id="pick">
+<a href="messi.html">Messi</a>
+<a href="chelsea.html">Chelsea</a>
 </div>
 </main>
+<script type="module">
+import {KIDS, loadData, summary, label} from './app.js?v=2';
+const pick = document.getElementById('pick');
+const cards = await Promise.all(KIDS.map(async ([k, name]) => {
+  const a = document.createElement('a'); a.href = k + '.html'; a.textContent = name;
+  const add = (tag, text) => { const e = document.createElement(tag); e.textContent = text; a.append(e); };
+  try {
+    const D = await loadData(k), s = summary(D);
+    add('span', D.klass);
+    add('b', !s.total ? 'Chưa có việc cho ' + label(s.next) : s.left ? 'Còn ' + s.left + '/' + s.total + ' việc cho ' + label(s.next) : 'Đã xong hết việc cho ' + label(s.next));
+    if (s.exam) add('span', s.exam.charAt(0).toUpperCase() + s.exam.slice(1));
+  } catch {}
+  return a;
+}));
+pick.replaceChildren(...cards);
+</script>
 </body>
 </html>
