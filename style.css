@@ -1,0 +1,51 @@
+/* Sổ tay học sinh: một cột, mực bút xanh trên giấy, bút dạ vàng đánh dấu ngày mai */
+:root{--paper:#f3f5fa;--card:#ffffff;--ink:#1b2440;--muted:#5d6785;--line:#d9deeb;--pen:#1f4fd1;--marker:#ffe27a;--warn:#b3371f;
+--display:'Lexend','Be Vietnam Pro',system-ui,sans-serif;--body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#121726;--card:#1b2236;--ink:#e8ecf8;--muted:#9aa4c2;--line:#2f3956;--pen:#8fadff;--marker:#6b5a12;--warn:#ff9a82}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--body)}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:1.5rem;font-weight:600;color:var(--pen)}
+h2{font-size:1.05rem;font-weight:600}
+a{color:var(--pen)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--pen);outline-offset:2px}
+.muted{color:var(--muted);font-size:.875rem}
+header{display:flex;flex-direction:column;gap:4px}
+nav.kids{display:flex;gap:8px;flex-wrap:wrap}
+nav.kids a{border:1px solid var(--pen);border-radius:999px;padding:4px 14px;text-decoration:none;font-weight:500}
+nav.kids a[aria-current=page]{background:var(--pen);color:var(--card)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.btn{border:1px solid var(--pen);color:var(--pen);background:transparent;border-radius:8px;padding:8px 12px;font-weight:500;cursor:pointer}
+.group{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--muted);margin:14px 0 6px}
+.group.late{color:var(--warn)}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item input[type=checkbox]{width:22px;height:22px;margin:1px 0 0;accent-color:var(--pen);flex:none;cursor:pointer}
+.item .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.item.done .txt{color:var(--muted);text-decoration:line-through}
+.chip{display:inline-block;font-size:.75rem;font-weight:600;color:var(--pen);border:1px solid var(--pen);border-radius:999px;padding:0 8px;margin-right:6px;white-space:nowrap}
+.empty{color:var(--muted);padding:8px 0}
+.foot{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+#msgbox{display:none;width:100%;margin-top:10px;min-height:120px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}
+.exam{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:10px 0;border-top:1px solid var(--line)}
+.exam:first-child{border-top:0}
+.exam .when{font-variant-numeric:tabular-nums;font-weight:600;color:var(--pen);white-space:nowrap}
+.exam .note{grid-column:2;color:var(--muted);font-size:.875rem}
+.exam.soon .when{background:var(--marker);color:var(--ink);padding:0 6px;border-radius:4px}
+.tkb-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid var(--line)}
+thead th{border-top:0;color:var(--muted);font-weight:600;font-size:.8rem}
+tbody th{font-family:var(--display);font-weight:600;white-space:nowrap}
+tr.next th,tr.next td{background:var(--marker)}
+tr.now th{color:var(--pen)}
+.legend{margin-top:10px}
+.legend b{background:var(--marker);padding:0 6px;border-radius:4px;font-weight:500}
+.pick{display:grid;gap:12px}
+.pick a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 16px;text-decoration:none;font-family:var(--display);font-size:1.2rem;font-weight:600}
+.pick a span{display:block;font-family:var(--body);font-size:.875rem;font-weight:400;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

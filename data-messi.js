@@ -1,0 +1,33 @@
+// Dữ liệu trang Messi. Mỗi lần cập nhật chỉ sửa file này.
+// Giữ nguyên id của việc cũ để dấu "đã xong" trên máy mọi người không bị mất.
+export default {
+  kid: 'messi', name: 'Messi', klass: 'Lớp 6/4', tkbName: 'Thời khóa biểu số 5',
+  updated: '2026-12-23 15:04',
+  tasks: [
+    {id:'t-20261224-lsdl', subject:'LSĐL', due:'2026-12-24', text:'Ôn Lịch sử và Địa lí (thi 13:30 thứ Năm 24/12)'},
+    {id:'t-20261224-khtn', subject:'KHTN', due:'2026-12-24', text:'Ôn KHTN theo đề cương (thi 15:00 thứ Năm 24/12)'},
+    {id:'t-20261224-chuanbi', subject:'Khác', due:'2026-12-24', text:'Soạn đồng phục và 3 bút xanh, có mặt ở trường lúc 13:00'}
+  ],
+  exams: [
+    {id:'e-20261224-lsdl', date:'2026-12-24', time:'13:30', subject:'Lịch sử và Địa lí (cuối kì)', note:'Có mặt 13:00, mặc đồng phục, mang 3 bút xanh'},
+    {id:'e-20261224-khtn', date:'2026-12-24', time:'15:00', subject:'KHTN (cuối kì)', note:''}
+  ],
+  tkbNote: 'Áp dụng từ 16/11/2026, bán trú',
+  tkb: [
+    [1, 'HĐTN (2), Văn (2)', 'LSĐL, GDTC (2)'],
+    [2, 'KHTN, Tích hợp (3)', 'Công nghệ, Văn (2)'],
+    [3, 'Ngoại ngữ, Nhạc, Năng lực số, GDCD', 'GDĐP, Tin QT, Toán'],
+    [4, 'Tích hợp (2), Toán (2)', 'Mĩ thuật, LSĐL (2)'],
+    [5, 'HĐTN, Tin, KHTN, STEM', 'Tích hợp (3)']
+  ],
+  papers: [
+    {id:'p-toan-1', subject:'Toán', title:'Toán số nguyên, đề 1'},
+    {id:'p-toan-2', subject:'Toán', title:'Toán số nguyên, đề 2'},
+    {id:'p-toan-3', subject:'Toán', title:'Toán số nguyên, đề 3'},
+    {id:'p-khtn', subject:'KHTN', title:'Đề ôn KHTN'},
+    {id:'p-gdcd', subject:'GDCD', title:'Đề ôn GDCD'},
+    {id:'p-congnghe', subject:'Công nghệ', title:'Đề ôn Công nghệ'},
+    {id:'p-tin', subject:'Tin', title:'Đề ôn Tin học'},
+    {id:'p-speaking', subject:'Ngoại ngữ', title:'Chủ đề luyện nói tiếng Anh'}
+  ]
+};
