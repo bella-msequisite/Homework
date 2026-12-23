@@ -2,7 +2,7 @@
 // Giữ nguyên id của việc cũ để dấu "đã xong" trên máy mọi người không bị mất.
 export default {
   kid: 'messi', name: 'Messi', klass: 'Lớp 6/4', tkbName: 'Thời khóa biểu số 5',
-  updated: '2026-12-23 15:12',
+  updated: '2026-12-23 15:18',
   tasks: [
     {id:'t-20261224-lsdl', subject:'LSĐL', due:'2026-12-24', text:'Ôn Lịch sử và Địa lí (thi 13:30 thứ Năm 24/12)'},
     {id:'t-20261224-khtn', subject:'KHTN', due:'2026-12-24', text:'Ôn KHTN theo đề cương (thi 15:00 thứ Năm 24/12)'},

@@ -85,6 +85,10 @@ export function start(D) {
   header.append(nav, el('h1', null, 'Bài tập hàng ngày của ' + D.name),
     el('div', 'muted', [D.klass, D.tkbName, 'Hôm nay ' + label(today)].filter(Boolean).join(' · ')),
     el('div', 'muted', 'Mẹ cập nhật lúc ' + D.updated.slice(11) + ' ngày ' + short(D.updated.slice(0, 10)) + '.'));
+  const links = el('div', 'links'), vn = el('a', 'btn', 'Mở vnEdu');
+  vn.href = 'https://vnedu.vn/'; vn.target = '_blank'; vn.rel = 'noopener';
+  links.append(vn, el('span', 'muted', 'Xem điểm, thông báo của trường (cần đăng nhập)'));
+  header.append(links);
   main.append(header);
 
   // 1. Tối nay làm gì
