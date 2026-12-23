@@ -2,15 +2,19 @@
 // Giữ nguyên id của việc cũ để dấu "đã xong" trên máy mọi người không bị mất.
 export default {
   kid: 'messi', name: 'Messi', klass: 'Lớp 6/4', tkbName: 'Thời khóa biểu số 5',
-  updated: '2026-12-23 15:18',
+  updated: '2026-12-23 16:32',
   tasks: [
     {id:'t-20261224-lsdl', subject:'LSĐL', due:'2026-12-24', text:'Ôn Lịch sử và Địa lí (thi 13:30 thứ Năm 24/12)'},
     {id:'t-20261224-khtn', subject:'KHTN', due:'2026-12-24', text:'Ôn KHTN theo đề cương (thi 15:00 thứ Năm 24/12)'},
+    {id:'t-20261224-dungcu-khtn', subject:'KHTN', due:'2026-12-24', text:'Soạn dụng cụ thi KHTN: 2 bút bi mực xanh, 2 bút chì 2B gọt sẵn, gôm mềm, thước kẻ, máy tính cầm tay', detail:'Bút chì 2B chỉ để tô đáp án trắc nghiệm, tô đậm và kín ô, đổi đáp án thì tẩy thật sạch. Bút bi xanh để ghi thông tin và làm tự luận, không dùng để tô trắc nghiệm.'},
     {id:'t-20261224-chuanbi', subject:'Khác', due:'2026-12-24', text:'Soạn đồng phục và 3 bút xanh, có mặt ở trường lúc 13:00'}
   ],
   exams: [
     {id:'e-20261224-lsdl', date:'2026-12-24', time:'13:30', subject:'Lịch sử và Địa lí (cuối kì)', note:'Có mặt 13:00, mặc đồng phục, mang 3 bút xanh'},
-    {id:'e-20261224-khtn', date:'2026-12-24', time:'15:00', subject:'KHTN (cuối kì)', note:''}
+    {id:'e-20261224-khtn', date:'2026-12-24', time:'15:00', subject:'KHTN (cuối kì)', note:'Mang 2 bút bi mực xanh, 2 bút chì 2B gọt sẵn, gôm mềm, thước kẻ, máy tính cầm tay. Bút chì chỉ tô trắc nghiệm, bút bi ghi thông tin và làm tự luận.'}
+  ],
+  notes: [
+    {id:'n-20261223-hocphi', text:'Cô nhắc: một số phụ huynh chưa hoàn tất học phí. Kiểm tra và thanh toán; tra phiếu báo qua link Yoyo cô gửi trong nhóm Zalo lớp hoặc theo mã học sinh trên phiếu báo.'}
   ],
   tkbNote: 'Áp dụng từ 16/11/2026, bán trú',
   tkb: [
